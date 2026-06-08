@@ -198,8 +198,9 @@
         .scroll-hint {
             position: absolute;
             bottom: 2rem;
-            left: 50%;
-            transform: translateX(-50%);
+            left: 0;
+            right: 0;
+            margin: 0 auto;
             z-index: 2;
             display: flex;
             flex-direction: column;
@@ -649,8 +650,7 @@
         ══════════════════════════════════ */
         @media (max-width: 640px) {
             nav { padding: 1rem 1.5rem; }
-            nav ul { gap: 1.5rem; }
-            nav ul li a { font-size: 0.68rem; }
+            nav ul { display: none; }
             .screenshots-grid { grid-template-columns: 1fr; }
             .update-item { grid-template-columns: 1fr; gap: 0.5rem; }
             .update-date { display: none; }
@@ -736,12 +736,12 @@
                     Tags: Essay / Devlog / Design / Unity / News
                 -->
 
-                <a class="update-item" href="https://medium.com/@yourhandle/your-article-slug" target="_blank" rel="noopener">
+                <a class="update-item" href="https://medium.com/@mark_74548/the-horror-that-doesnt-show-its-hand-13f2653ea005" target="_blank" rel="noopener">
                     <div class="update-date">Jun 2026</div>
                     <div class="update-content">
                         <span class="update-tag">Essay</span>
                         <div class="update-title">The Horror That Doesn't Show Its Hand <span class="update-arrow">→</span></div>
-                        <p class="update-excerpt">Why restraint is the hardest thing to build into a horror game, and what The Willows has to do with it.</p>
+                        <p class="update-excerpt">Can a Horror Game Be Genuinely Restrained?</p>
                     </div>
                 </a>
 
